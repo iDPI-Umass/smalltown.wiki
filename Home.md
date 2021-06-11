@@ -23,7 +23,7 @@ Smalltown has some key differences from Mastodon. This wiki documents those diff
 * Configurable bookmarks
 * Configurable lists
 * Configurable relationships
-* Configurable favicons, icons
+* Configurable icons, favicons
 * Configurable locked posts/accounts
 
 ## UI changes
