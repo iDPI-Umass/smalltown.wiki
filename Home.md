@@ -29,7 +29,7 @@ Smalltown has some key differences from Mastodon. This wiki documents those diff
 ## UI changes
 
 * Added SSO to /about pages
-* Removed footer links, third-party app buttons, removed user stats
+* Removed footer links, third-party app buttons, and user stats
 * Removed federated timelines when completely siloed
 * Removed verified links
 * Unbranded
