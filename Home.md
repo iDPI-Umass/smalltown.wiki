@@ -8,11 +8,11 @@ Smalltown has some key differences from Mastodon. This wiki documents those diff
 * Featured topics
 * Restore deleted posts
 * Disable replies
+* Custom email notifications for post-level moderation actions
+* Staff can see follower-only posts
 * Staff badges
 * Configurable max post characters
 * Support this site link
-* Custom email notifications for post-level moderation actions
-* Staff can see follower-only posts
 
 ## More customization through the admin dashboard
 
