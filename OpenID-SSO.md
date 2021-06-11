@@ -6,7 +6,7 @@ Mastodon currently allows you to set up Single Sign On (SSO) with frameworks inc
 ## How
 To set up your site to support SSO with OpenID Connect, you first need to select an OpenID provider. This is the service that will handle authentication. 
 
-Once you have an OpenID provider, edit .env.production to add the following variables:
+Once you have an OpenID provider, edit ```.env.production``` to add the following variables:
 
 ```
 OIDC_ENABLED=true
