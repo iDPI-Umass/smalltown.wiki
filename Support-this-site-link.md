@@ -5,3 +5,5 @@ Running a site isn’t easy. Often admins need support. Providing an easy to acc
 
 ## How
 Admins provide a URL in the admin dashboard.
+
+Users click on the link in the link footer.
