@@ -18,7 +18,6 @@ Smalltown has some key differences from Mastodon. This wiki documents those diff
 
 * Configurable SSO auto-approval
 * Configurable direct messages
-* Configurable direct messages
 * Configurable development tab
 * Configurable personal featured hashtags
 * Configurable bookmarks
