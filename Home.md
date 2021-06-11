@@ -4,39 +4,39 @@ Smalltown has some key differences from Mastodon. This wiki documents those diff
 
 ## New features
 
-* OpenID SSO
-* Featured topics
-* Restore deleted posts
-* Disable replies
-* Custom email notifications for post-level moderation actions
-* Staff can see follower-only posts
-* Staff badges
-* Configurable max post characters
-* Support this site link
+* [OpenID SSO](https://github.com/chandrn7/civic-logic/wiki/OpenID-SSO)
+* [Featured topics](https://github.com/chandrn7/civic-logic/wiki/Featured-topics)
+* [Restore deleted posts](https://github.com/chandrn7/civic-logic/wiki/Restore-deleted-posts)
+* [Disable replies](https://github.com/chandrn7/civic-logic/wiki/Disable-replies)
+* [Custom email notifications for post-level moderation actions](https://github.com/chandrn7/civic-logic/wiki/Custom-email-notifications-for-post-level-moderation-actions)
+* [Staff can see follower-only posts](https://github.com/chandrn7/civic-logic/wiki/Staff-can-see-follower-only-posts)
+* [Staff badges](https://github.com/chandrn7/civic-logic/wiki/Staff-badges)
+* [Configurable max post characters](https://github.com/chandrn7/civic-logic/wiki/Configurable-max-post-characters)
+* [Support this site link](https://github.com/chandrn7/civic-logic/wiki/Support-this-site-link)
 
 ## More customization through the admin dashboard
 
-* Configurable SSO auto-approval
-* Configurable direct messages
-* Configurable development tab
-* Configurable personal featured hashtags
-* Configurable bookmarks
-* Configurable lists
-* Configurable relationships
-* Configurable icons, favicons
-* Configurable locked posts/accounts
+* [Configurable SSO auto-approval](https://github.com/chandrn7/civic-logic/wiki/Configurable-SSO-auto-approval)
+* [Configurable direct messages](https://github.com/chandrn7/civic-logic/wiki/Configurable-direct-messages)
+* [Configurable development tab](https://github.com/chandrn7/civic-logic/wiki/Configurable-development-tab)
+* [Configurable personal featured hashtags](https://github.com/chandrn7/civic-logic/wiki/Configurable-personal-featured-hashtags)
+* [Configurable bookmarks](https://github.com/chandrn7/civic-logic/wiki/Configurable-bookmarks)
+* [Configurable lists](https://github.com/chandrn7/civic-logic/wiki/Configurable-lists)
+* [Configurable relationships](https://github.com/chandrn7/civic-logic/wiki/Configurable-relationships)
+* [Configurable icons, favicons](https://github.com/chandrn7/civic-logic/wiki/Configurable-icons,-favicons)
+* [Configurable locked posts/accounts](https://github.com/chandrn7/civic-logic/wiki/Configurable-locked-posts-and-accounts)
 
 ## UI changes
 
-* Added SSO to /about pages
-* Removed footer links, third-party app buttons, and user stats
-* Removed federated timelines when completely siloed
-* Removed verified links
-* Unbranded
+* [Added SSO to about pages](https://github.com/chandrn7/civic-logic/wiki/Added-SSO-to--about-pages)
+* [Removed footer links, third-party app buttons, and user stats](https://github.com/chandrn7/civic-logic/wiki/Removed-footer-links,-third-party-app-buttons,-and-user-stats)
+* [Removed federated timelines when completely siloed](https://github.com/chandrn7/civic-logic/wiki/Removed-federated-timelines-when-completely-siloed)
+* [Removed verified links](https://github.com/chandrn7/civic-logic/wiki/Removed-verified-links)
+* [Unbranded](https://github.com/chandrn7/civic-logic/wiki/Unbranded)
 
 ## Changes to limited federation mode 
 
-* Added /about pages back to limited federation mode
-* Made activity and trends API available in limited federation mode
-* Added embed to limited federation mode
+* [Added about pages back to limited federation mode](https://github.com/chandrn7/civic-logic/wiki/Added--about-pages-back-to-limited-federation-mode)
+* [Made activity and trends API available in limited federation mode](https://github.com/chandrn7/civic-logic/wiki/Made-activity-and-trends-API-available-in-limited-federation-mode)
+* [Added embed to limited federation mode](https://github.com/chandrn7/civic-logic/wiki/Added-embed-to-limited-federation-mode)
 
