@@ -36,7 +36,7 @@ Smalltown has some key differences from Mastodon. This wiki documents those diff
 
 ## Changes to limited federation mode 
 
-* Add /about pages back to limited federation mode
-* Make activity and trends information available in limited federation mode
-* Add embed to limited federation mode
+* Added /about pages back to limited federation mode
+* Made activity and trends information available in limited federation mode
+* Added embed to limited federation mode
 
