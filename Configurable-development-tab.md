@@ -1,4 +1,4 @@
-On Smalltown admins can choose whether to display the development tab for users who aren’t staff. Non-staff users can still create applications through the API when the development tab is hidden.
+On Smalltown, admins can choose whether to display the development tab for users who aren’t staff. Users who aren't staff can still create applications through the API when the development tab is hidden.
 
 ## Why
 
