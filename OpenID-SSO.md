@@ -21,7 +21,7 @@ OIDC_REDIRECT_URI=https://example.social/auth/auth/openid_connect/callback
 ```
 
 * ```OIDC_ENABLED``` is a flag that tells Smalltown you are using OpenID Connect.
-* ```OIDC_DISPLAY_NAME``` is the name of the OpenID provider. This will be displayed on login buttons. Is restricted to one word.
+* ```OIDC_DISPLAY_NAME``` is the name of the OpenID provider. This will be displayed on login buttons. Restricted to one word.
 * ```OIDC_ISSUER``` is the root URL for the authorization server.
 * ```OIDC_DISCOVERY``` is a flag that determines whether OpenID discovery should be used. Recommended if the OpenID provider supports discovery.
 * ```OIDC_SCOPE``` specifies which OpenID scopes to include. openid, profile, and email are recommended for most use cases.
