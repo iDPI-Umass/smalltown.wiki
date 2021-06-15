@@ -31,3 +31,8 @@ OIDC_REDIRECT_URI=https://example.social/auth/auth/openid_connect/callback
 * ```OIDC_REDIRECT_URI``` is the URL that the OpenID provider will call after it has finished authorization. Should almost always be ```https://example.social/auth/auth/openid_connect/callback```.
 
 This is typically all that you will need to configure OpenID Connect to work with Smalltown. However, if you have a more complex use-case, or want to learn more, checkout the [official OpenID Connect documentation](https://openid.net/connect/) and/or the [Omniauth OpenID Connect documentation](https://gitlab.com/gitlab-org/gitlab-omniauth-openid-connect).
+
+## Appendix
+When successfully configured, a button with ```OIDC_DISPLAY_NAME``` will be added to the log-in and sign-up forms.
+
+![Screen Shot 2021-05-11 at 2 43 00 PM](https://user-images.githubusercontent.com/25374112/117868162-442b5c00-b267-11eb-8143-22b79d9c5e36.png)
