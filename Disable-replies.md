@@ -5,3 +5,5 @@ Replies are a common place where conversations get out of hand. Allowing moderat
 
 ## How
 Moderators can take action to disable replies on a post anywhere there is a post-level moderation action table. There is a “Disable replies” button that will disable the replies on the selected posts.
+
+![Screen Shot 2021-06-15 at 4 01 18 PM](https://user-images.githubusercontent.com/25374112/122115945-fb7d3a80-cdf2-11eb-9720-afbaac025066.png)
