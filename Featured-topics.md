@@ -6,7 +6,7 @@ It can be difficult to find posts that you’re interested in, especially if you
 ## How
 **Admins** go to the “Administration tab” on the “Preferences” page. Then select “Featured topics” and input the name of the featured topic. Featured topics have to be valid hashtags—most importantly, one word.
 
-<img src="https://user-images.githubusercontent.com/25374112/122105444-c7038180-cde6-11eb-8c67-64fa727c9174.png" width="40%" height="40%">
+<img src="https://user-images.githubusercontent.com/25374112/122105444-c7038180-cde6-11eb-8c67-64fa727c9174.png" width="50%" height="50%">
 
 **Users** click on the panel button “Featured topics” to view the list of featured topics. Users can click again on a specific topic to see all the posts associated with it.
 
