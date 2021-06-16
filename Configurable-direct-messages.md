@@ -8,4 +8,5 @@ Mastodon has no way for admins to configure direct message functionality (direct
 
 Toggle the box in the admin dashboard. Default is checked.
 
-![Screen Shot 2021-06-16 at 12 08 08 PM](https://user-images.githubusercontent.com/25374112/122254854-8e71af80-ce9b-11eb-9ff0-e6f7d26782d9.png)
+![Screen Shot of direct messages checkbox](https://user-images.githubusercontent.com/25374112/122258185-c29a9f80-ce9e-11eb-8582-ea1f9d89a56e.png)
+
