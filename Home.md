@@ -30,7 +30,7 @@ Smalltown has some key differences from Mastodon. This wiki documents those diff
 
 * [Added SSO to about pages](https://github.com/chandrn7/civic-logic/wiki/Added-SSO-to-about-pages)
 * [Removed footer links, third-party app buttons, and user stats](https://github.com/chandrn7/civic-logic/wiki/Removed-footer-links,-third-party-app-buttons,-and-user-stats)
-* [Removed federated timelines when completely siloed](https://github.com/chandrn7/civic-logic/wiki/Removed-federated-timelines-when-completely-siloed)
+* [Removed federated timeline when completely siloed](https://github.com/chandrn7/civic-logic/wiki/Removed-federated-timeline-when-completely-siloed)
 * [Removed verified links](https://github.com/chandrn7/civic-logic/wiki/Removed-verified-links)
 * [Unbranded](https://github.com/chandrn7/civic-logic/wiki/Unbranded)
 
