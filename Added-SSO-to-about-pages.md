@@ -1,5 +1,5 @@
 ## Why
-SSO buttons should be displayed everywhere a user can sign in and sign up. This is more consistent and makes it more likely that users take advantage of SSO.
+SSO buttons should be displayed everywhere a user can sign in and sign up. On Mastodon, SSO buttons are only displayed on the /auth/sign_in page. Adding SSO buttons to about pages is more consistent and makes it more likely that users take advantage of SSO.
 
 ## Appendix
 
