@@ -6,6 +6,6 @@ The advanced relationships page can be confusing and unnecessary for people who 
 
 ## How
 
-Toggle the box in the admin dashboard. Default is unchecked.
+Toggle the box in "Site settings". Default is unchecked.
 
 ![Screen Shot of advanced relationships checkbox](https://user-images.githubusercontent.com/25374112/122259042-b7943f00-ce9f-11eb-8a7d-05fb28682db7.png)
