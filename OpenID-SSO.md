@@ -35,4 +35,5 @@ This is typically all that you will need to configure OpenID Connect to work wit
 ## Appendix
 When successfully configured, a button with ```OIDC_DISPLAY_NAME``` will be added to the log-in and sign-up forms.
 
-![Screen Shot 2021-05-11 at 2 43 00 PM](https://user-images.githubusercontent.com/25374112/117868162-442b5c00-b267-11eb-8143-22b79d9c5e36.png)
+![Screen Shot of log-in page with SSO button](https://user-images.githubusercontent.com/25374112/122265265-8703d380-cea6-11eb-871e-9de254b1f3f0.png)
+
