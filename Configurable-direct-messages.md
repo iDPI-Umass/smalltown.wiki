@@ -1,4 +1,4 @@
-On Smalltown admins can choose whether to allow direct messages on their site.
+On Smalltown, admins can choose whether to allow direct messages on their site.
 
 ## Why
 
@@ -6,7 +6,7 @@ Mastodon has no way for admins to configure direct message functionality (direct
 
 ## How
 
-Toggle the box in the admin dashboard. Default is checked.
+Toggle the box in "Site settings". Default is checked.
 
 ![Screen Shot of direct messages checkbox](https://user-images.githubusercontent.com/25374112/122258185-c29a9f80-ce9e-11eb-8582-ea1f9d89a56e.png)
 
