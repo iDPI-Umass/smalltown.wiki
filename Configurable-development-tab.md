@@ -1,9 +1,9 @@
-On Smalltown, admins can choose whether to display the development tab for users who aren’t staff. Users who aren't staff can still create applications through the API when the development tab is hidden.
+On Smalltown, admins can choose whether to allow API access for users who aren’t staff.
 
 ## Why
-
-The development tab can be confusing for less technically-savvy users. Site staff also may want to make it difficult for users to access the API.
+Admins may want to restrict access to the API for privacy reasons.
 
 ## How
+Toggle the box in "Site settings". Default is checked.
 
-Check the box in the admin dashboard.
+![Screen Shot non-staff development checkbox](https://user-images.githubusercontent.com/25374112/122292541-166baf80-cec4-11eb-8cab-85b65c50cb19.png)
