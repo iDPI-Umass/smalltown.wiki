@@ -24,7 +24,7 @@ Smalltown has some key differences from Mastodon. This wiki documents those diff
 * [Configurable lists](https://github.com/chandrn7/civic-logic/wiki/Configurable-lists)
 * [Configurable advanced relationships page](https://github.com/chandrn7/civic-logic/wiki/Configurable-advanced-relationships-page)
 * [Configurable icons, favicons](https://github.com/chandrn7/civic-logic/wiki/Configurable-icons,-favicons)
-* [Configurable locked posts/accounts](https://github.com/chandrn7/civic-logic/wiki/Configurable-locked-posts-and-accounts)
+* [Configurable private posts and accounts](https://github.com/chandrn7/civic-logic/wiki/Configurable-private-posts-and-accounts)
 
 ## UI changes
 
