@@ -1,4 +1,4 @@
-__Smalltown__ is a fork of Mastodon.
+__Smalltown__ is a fork of Mastodon. Smalltown is designed for civic communities looking to run their own social networks, though any community that is well-defined and has a purpose may find it useful. It is intended for servers that use Mastodon’s limited federation mode (federation whitelist) and are either completely siloed or federate with a few, trusted servers.
 
 Smalltown has some key differences from Mastodon. This wiki documents those differences. Here is a table of contents:
 
