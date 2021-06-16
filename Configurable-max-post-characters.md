@@ -1,4 +1,4 @@
-Smalltown allows you to specify a different max post characters than the original 500 characters limit in Mastodon.
+Smalltown allows admins to specify a different max post characters than the original 500 characters limit in Mastodon.
 
 ## Why
 Some sites would like to be able to include more content in each post. This enables admins to tailor the max characters to their needs.
