@@ -1,4 +1,4 @@
-Smalltown includes activity and trends information that was removed when limited federation mode was implemented in Mastodon.
+Smalltown includes activity and trends functionality that was removed when limited federation mode was implemented in Mastodon.
 
 ## Why
 
