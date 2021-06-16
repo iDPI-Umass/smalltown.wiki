@@ -18,7 +18,7 @@ Smalltown has some key differences from Mastodon. This wiki documents those diff
 
 * [Configurable SSO auto-approval](https://github.com/chandrn7/civic-logic/wiki/Configurable-SSO-auto-approval)
 * [Configurable direct messages](https://github.com/chandrn7/civic-logic/wiki/Configurable-direct-messages)
-* [Configurable development tab](https://github.com/chandrn7/civic-logic/wiki/Configurable-development-tab)
+* [Configurable API access](https://github.com/chandrn7/civic-logic/wiki/Configurable-API-access)
 * [Configurable personal featured hashtags](https://github.com/chandrn7/civic-logic/wiki/Configurable-personal-featured-hashtags)
 * [Configurable bookmarks](https://github.com/chandrn7/civic-logic/wiki/Configurable-bookmarks)
 * [Configurable lists](https://github.com/chandrn7/civic-logic/wiki/Configurable-lists)
