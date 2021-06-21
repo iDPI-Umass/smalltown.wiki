@@ -1,10 +1,13 @@
-* [Deployment](#deployment)
-* [Initial migration to Smalltown](#initial-migration-to-smalltown)
-* [Development environment](#development-environment)
+There are three steps to setting up a site that runs Smalltown:
+1. [Deployment](#deployment)
+1. [Initial migration to Smalltown](#initial-migration-to-smalltown)
+1. [Development environment](#development-environment)
+
+After finishing steps one and two, you should have a live site that runs Smalltown. If that's all you want, then you're finished! But if you want to make custom changes to your site, step three will walk you through how to set up a development environment.
 
 ## Deployment
 
-Follow the [official Mastodon guide](https://docs.joinmastodon.org/user/run-your-own/), or [this guide by Alex Gleason](https://blog.alexgleason.me/fediverse-guide/) to deploy Mastodon. Alex Gleason's guide may be a better resource, especially for administrators with less experience, as it walks through how to deploy using a 1-click install from Digital Ocean, which makes deploying a site much easier.
+Follow the [official Mastodon guide](https://docs.joinmastodon.org/user/run-your-own/), or [this guide by Alex Gleason](https://blog.alexgleason.me/fediverse-guide/) to deploy Mastodon. Alex Gleason's guide may be a better resource, especially for administrators with less experience, as it walks through how to deploy using a 1-click install from Digital Ocean, which makes deploying a site much easier. After this step, you should have a live site that is running Mastodon.
 
 ## Initial migration to Smalltown
 
@@ -41,7 +44,7 @@ Next, precompile your static assets:
 ```
 RAILS_ENV=production bundle exec rails assets:precompile
 ```
-And restart your Mastodon services. That should be everything!
+And restart your Mastodon services. That should be everything! You should have a live site that is running Smalltown now!
 ```
 systemctl restart mastodon-sidekiq systemctl reload mastodon-web systemctl restart mastodon-streaming
 ```
