@@ -92,6 +92,6 @@ If you want a blank slate, re-provision the server by running:
 vagrant provision
 ```
 
-Sometimes you may have to restart the server for changes to take effect. Ctrl-C and then running `vagrant ssh -c "cd /vagrant && foreman start` should suffice.
+Sometimes you may have to restart/recompile Smalltown for changes to the code to take effect. Ctrl-C and run `vagrant ssh -c "cd /vagrant && foreman start`.
 
 To run database migrations, you have to SSH into the VirtualBox and run the appropriate commands.
