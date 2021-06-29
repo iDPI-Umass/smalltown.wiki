@@ -4,6 +4,20 @@ Smalltown allows admins to specify a different max post characters than the orig
 Some sites would like to be able to include more content in each post. This enables admins to tailor the max characters to their needs.
 
 ## How
-Go to "Site settings". Input your custom max post characters. Default is 500.
+Add the following line to your ```.env.production``` file:
+```
+MAX_STATUS_CHARS=3000
+```
 
-![Screen Shot of configurable max post chars](https://user-images.githubusercontent.com/25374112/122822789-8b682c00-d2ac-11eb-8223-5451ba176553.png)
+Replace ```3000``` with the limit you want and recompile the assets:
+```
+sudo su - mastodon
+cd live
+RAILS_ENV=production bundle exec rails assets:precompile
+exit
+```
+
+Then restart Smalltown:
+```
+sudo systemctl restart mastodon-streaming.service mastodon-sidekiq.service mastodon-web.service
+```
