@@ -3,7 +3,7 @@ __Smalltown__ is a fork of Mastodon. Smalltown is designed for civic communities
 Smalltown has some key differences from Mastodon. This wiki documents those differences. Here is a table of contents:
 
 ## Installation
-* [How to setup a site that runs Smalltown](https://github.com/chandrn7/civic-logic/wiki/How-to-setup-a-site-that-runs-Smalltown)
+* [How to set up a site that runs Smalltown](https://github.com/chandrn7/smalltown/wiki/How-to-set-up-a-site-that-runs-Smalltown)
 * Latest release
 
 ## New features
