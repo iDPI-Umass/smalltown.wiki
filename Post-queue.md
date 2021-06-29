@@ -1,7 +1,7 @@
 On Smalltown, admins can turn a post queue on and off. All posts submitted while the queue is on must be approved by site staff before they appear on timelines. 
 
 ## Why
-Some sites are run by one or two people. They can't always find time to moderate, especially during off hours like at night. Turning a post queue on would help them to safely moderate their site, allowing them to review posts before they appear on timelines. A post queue is also useful for sites that want to limit discussion to certain time periods—like a network that wants to encourage discussion outside of working hours. A post queue can also be a pro-social feature, slowing down discussion and encouraging thoughtfulness and reflection by users. (See [Front Porch Forum's experience](https://www.theverge.com/2019/1/24/18129437/front-porch-forum-vermont-social-network-listserv-local-online-community) with a post queue.)
+Some sites are run by one or two people. They can't always find time to moderate, especially during off hours like at night. Turning a post queue on can help them safely moderate their site, allowing them to review posts before they appear on timelines. A post queue is also useful for sites that want to limit discussion to certain time periods—like a network that wants to encourage discussion outside of working hours. A post queue can also be a pro-social feature, slowing down discussion and encouraging thoughtfulness and reflection by users. (See [Front Porch Forum's experience](https://www.theverge.com/2019/1/24/18129437/front-porch-forum-vermont-social-network-listserv-local-online-community) with a post queue.)
 
 ## How
 **To turn the post queue on**, admins toggle the box in "Site settings". Default is unchecked.
