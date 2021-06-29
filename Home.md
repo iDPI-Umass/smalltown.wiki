@@ -9,6 +9,7 @@ Smalltown has some key differences from Mastodon. This wiki documents those diff
 ## New features
 
 * [OpenID SSO](https://github.com/chandrn7/civic-logic/wiki/OpenID-SSO)
+* [Post queue](https://github.com/chandrn7/smalltown/wiki/Post-queue)
 * [Featured topics](https://github.com/chandrn7/civic-logic/wiki/Featured-topics)
 * [Restore deleted posts](https://github.com/chandrn7/civic-logic/wiki/Restore-deleted-posts)
 * [Disable replies](https://github.com/chandrn7/civic-logic/wiki/Disable-replies)
