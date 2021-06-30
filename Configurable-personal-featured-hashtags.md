@@ -4,6 +4,6 @@ On Smalltown, admins can choose whether to enable [personal featured hashtags](h
 Personal featured hashtags can be confusing and unnecessary for people who aren’t power-users.
 
 ## How
-Toggle the box in "Site settings". Default is checked.
+Toggle the box in "Site settings". Default is unchecked.
 
-![Screen Shot of personal featured hashtags checkbox](https://user-images.githubusercontent.com/25374112/122256549-2de37200-ce9d-11eb-855d-746e771fa378.png)
+<img width="297" alt="Screen Shot 2021-06-30 at 11 37 14 AM" src="https://user-images.githubusercontent.com/25374112/123990247-98190e00-d997-11eb-86f0-fe2a67eb60f8.png">
