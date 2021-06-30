@@ -15,6 +15,7 @@ Smalltown has some key differences from Mastodon. This wiki documents those diff
 * [Disable replies](https://github.com/chandrn7/civic-logic/wiki/Disable-replies)
 * [Custom email notifications for post-level moderation actions](https://github.com/chandrn7/civic-logic/wiki/Custom-email-notifications-for-post-level-moderation-actions)
 * [Site staff can see followers-only posts](https://github.com/chandrn7/smalltown/wiki/Site-staff-can-see-followers-only-posts)
+* [Followers-only posts available only to users with private accounts](https://github.com/chandrn7/smalltown/wiki/Followers-only-posts-available-only-to-users-with-private-accounts)
 * [Staff badges](https://github.com/chandrn7/civic-logic/wiki/Staff-badges)
 * [Configurable max post characters](https://github.com/chandrn7/civic-logic/wiki/Configurable-max-post-characters)
 * [Support this site link](https://github.com/chandrn7/civic-logic/wiki/Support-this-site-link)
