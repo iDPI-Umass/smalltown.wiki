@@ -1,4 +1,4 @@
-Smalltown allows you to embed posts in limited federation mode. Embeds were removed when limited federation mode was implemented in Mastodon.
+Smalltown allows users to embed posts in limited federation mode. Embeds were removed when limited federation mode was implemented in Mastodon.
 
 ## Why
 
