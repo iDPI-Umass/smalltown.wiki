@@ -7,7 +7,7 @@ After finishing steps one and two, you should have a live site that runs Smallto
 
 ## Deployment
 
-Follow the [official Mastodon guide](https://docs.joinmastodon.org/user/run-your-own/), or [this guide by Alex Gleason](https://blog.alexgleason.me/fediverse-guide/) to deploy Mastodon. Alex Gleason's guide may be a better resource, especially for admins with less experience, as it walks through how to deploy using a 1-click install from Digital Ocean, which makes deploying a site much easier. After this step, you should have a live site that is running Mastodon.
+Follow the [official Mastodon guide](https://docs.joinmastodon.org/user/run-your-own/), or [this guide by Alex Gleason](https://blog.alexgleason.me/fediverse-guide/) to deploy Mastodon. Alex Gleason's guide may be a better resource, especially for admins with less experience, as it walks through how to deploy using a 1-click install from Digital Ocean which makes deploying a site much easier. After this step, you should have a live site that is running Mastodon.
 
 ## Initial migration to Smalltown
 
