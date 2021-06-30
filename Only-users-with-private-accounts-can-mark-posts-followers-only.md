@@ -1,4 +1,4 @@
-On Smalltown, users can mark a post as followers-only only if their account is private.
+On Smalltown, only users with private accounts can mark posts followers-only.
 
 ## Why
 
