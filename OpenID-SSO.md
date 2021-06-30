@@ -33,7 +33,7 @@ OIDC_REDIRECT_URI=https://example.social/auth/auth/openid_connect/callback
 This is typically all that you will need to configure OpenID Connect to work with Smalltown. However, if you have a more complex use-case, or want to learn more, checkout the [official OpenID Connect documentation](https://openid.net/connect/) and/or the [Omniauth OpenID Connect documentation](https://gitlab.com/gitlab-org/gitlab-omniauth-openid-connect).
 
 ## Appendix
-When successfully configured, a button with ```OIDC_DISPLAY_NAME``` will be added to the log-in and sign-up forms.
+When successfully configured, a button with ```OIDC_DISPLAY_NAME``` will be added to the login and sign-up forms.
 
 ![Screen Shot of log-in page with SSO button](https://user-images.githubusercontent.com/25374112/122265265-8703d380-cea6-11eb-871e-9de254b1f3f0.png)
 
