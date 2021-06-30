@@ -8,5 +8,5 @@ Admins may want all posts and accounts to be public. For example, if the site is
 
 Toggle the box in "Site settings". Default is unchecked.
 
-![Screen Shot of private posts/accounts checkbox](https://user-images.githubusercontent.com/25374112/122261098-06db6f00-cea2-11eb-91b0-15f84b9194ca.png)
+<img width="410" alt="Screen Shot of private posts and accounts check box" src="https://user-images.githubusercontent.com/25374112/123991401-b03d5d00-d998-11eb-9a35-9ca28e327017.png">
 
