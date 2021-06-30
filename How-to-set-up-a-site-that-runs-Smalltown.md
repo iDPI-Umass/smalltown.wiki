@@ -27,7 +27,7 @@ The output should be:
 
 Next, add the Smalltown Github repo as a remote called `smalltown` and make a branch off of `v3.4.0` for your new, modified installation. Then, switch to that new branch.
 ```
-git remote add smalltown https://github.com/chandrn7/civic-logic.git
+git remote add smalltown https://github.com/chandrn7/smalltown.git
 git branch smalltown-vx.x.x
 git checkout smalltown-vx.x.x
 ```
@@ -65,7 +65,7 @@ Here's the [official Mastodon guide to setting up a development environment](htt
 
 ### Step 2: Clone Smalltown Github repo
 ```
-git clone https://github.com/chandrn7/civic-logic.git
+git clone https://github.com/chandrn7/smalltown.git
 ```
 
 ### Step 3: Provision VirtualBox
