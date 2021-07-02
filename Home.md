@@ -11,6 +11,7 @@ Smalltown has some key differences from Mastodon. This wiki documents those diff
 * [OpenID SSO](https://github.com/chandrn7/civic-logic/wiki/OpenID-SSO)
 * [Post queue](https://github.com/chandrn7/smalltown/wiki/Post-queue)
 * [Featured topics](https://github.com/chandrn7/civic-logic/wiki/Featured-topics)
+* [Post digest](https://github.com/chandrn7/smalltown/wiki/Post-digest)
 * [Restore deleted posts](https://github.com/chandrn7/civic-logic/wiki/Restore-deleted-posts)
 * [Disable replies](https://github.com/chandrn7/civic-logic/wiki/Disable-replies)
 * [Custom email notifications for post-level moderation actions](https://github.com/chandrn7/civic-logic/wiki/Custom-email-notifications-for-post-level-moderation-actions)
