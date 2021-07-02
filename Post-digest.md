@@ -24,3 +24,5 @@ POST_DIGEST_ZONE=America/Phoenix
 **Users** can choose whether or not to receive post digest emails by going to their notification preferences and toggling the checkbox.
 
 ![Screen Shot of post digest checkbox](https://user-images.githubusercontent.com/25374112/124334483-2c849b80-db65-11eb-9ca2-618acfb225d5.png)
+
+If there are less than ten recent posts, all of them will be included in the post digest. If there are no recent posts, no post digest will be sent.
