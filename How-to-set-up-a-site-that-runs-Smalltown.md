@@ -11,21 +11,21 @@ Follow the [official Mastodon guide](https://docs.joinmastodon.org/user/run-your
 
 ## Initial migration to Smalltown
 
-Assuming you are running Mastodon 3.4.0 (you have the `v3.4.0` tag checked out in git and a git log shows your most recent commit is `4c7efdba402b6b8ee0363b6f1dc2c202303d7623`).
+Assuming you are running Mastodon 3.4.1 (you have the `v3.4.1` tag checked out in git).
 
 To begin, switch to the `mastodon` user and navigate to the Mastodon root directory:
 ```
 su - mastodon
 cd /home/mastodon/live
 ```
-First, check that you're on the v3.4.0 tag:
+First, check that you're on the v3.4.1 tag:
 ```
 git describe --tags 
 ```
 The output should be:
-`v3.4.0`
+`v3.4.1`
 
-Next, add the Smalltown Github repo as a remote called `smalltown` and make a branch off of `v3.4.0` for your new, modified installation. Then, switch to that new branch.
+Next, add the Smalltown Github repo as a remote called `smalltown` and make a branch off of `v3.4.1` for your new, modified installation. Then, switch to that new branch.
 ```
 git remote add smalltown https://github.com/chandrn7/smalltown.git
 git branch smalltown-vx.x.x
