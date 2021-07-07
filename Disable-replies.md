@@ -6,7 +6,7 @@ Replies are a common place where conversations get out of hand. Allowing moderat
 ## How
 **To allow moderators to disable replies**, admins toggle the box in "Site settings". Default is unchecked.
 
-<img width="819" alt="Screen Shot of disable replies check box" src="https://user-images.githubusercontent.com/25374112/123986427-48851300-d994-11eb-95cf-a1de9d949b2a.png">
+<img width="611" alt="Screen Shot 2021-07-07 at 11 59 19 AM" src="https://user-images.githubusercontent.com/25374112/124792182-c740f980-df1a-11eb-957b-ae3d24d36162.png">
 
 **To disable replies on a post**, site staff can take action anywhere there is a post-level moderation action table. There is a “Disable replies” button that will disable the replies on the selected posts.
 
