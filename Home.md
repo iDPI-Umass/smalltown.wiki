@@ -13,6 +13,7 @@ Smalltown has some key differences from Mastodon. This wiki documents those diff
 * [Post digest](https://github.com/chandrn7/smalltown/wiki/Post-digest)
 * [Featured topics](https://github.com/chandrn7/civic-logic/wiki/Featured-topics)
 * [Restore deleted posts](https://github.com/chandrn7/civic-logic/wiki/Restore-deleted-posts)
+* [Local timeline RSS](https://github.com/chandrn7/smalltown/wiki/Local-timeline-RSS)
 * [Disable replies](https://github.com/chandrn7/civic-logic/wiki/Disable-replies)
 * [Custom email notifications for post-level moderation actions](https://github.com/chandrn7/civic-logic/wiki/Custom-email-notifications-for-post-level-moderation-actions)
 * [Site staff can see followers-only posts](https://github.com/chandrn7/smalltown/wiki/Site-staff-can-see-followers-only-posts)
