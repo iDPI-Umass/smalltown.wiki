@@ -14,7 +14,7 @@ OIDC_DISPLAY_NAME=phantauth
 OIDC_ISSUER=https://phantauth.net
 OIDC_DISCOVERY=true
 OIDC_SCOPE=openid,profile,email
-OIDC_UID_FIELD=preferred_username
+OIDC_UID_FIELD=unique_id
 OIDC_CLIENT_ID=test.client
 OIDC_CLIENT_SECRET=...
 OIDC_REDIRECT_URI=https://example.social/auth/auth/openid_connect/callback
@@ -25,7 +25,7 @@ OIDC_REDIRECT_URI=https://example.social/auth/auth/openid_connect/callback
 * ```OIDC_ISSUER``` is the root URL for the authorization server.
 * ```OIDC_DISCOVERY``` is a flag that determines whether [OpenID discovery](https://openid.net/specs/openid-connect-discovery-1_0.html) should be used. Recommended if the OpenID provider supports discovery.
 * ```OIDC_SCOPE``` specifies which OpenID scopes to include. ```openid```, ```profile```, and ```email``` are recommended for most use cases.
-* ```OIDC_UID_FIELD``` specifies the field of the user info response to be used as a username. Defaults to ```sub```.
+* ```OIDC_UID_FIELD``` specifies the field of the user info response to be used as a unique id. Defaults to ```sub```.
 * ```OIDC_CLIENT_ID``` is the OAuth2 client id obtained from the OpenID provider.
 * ```OIDC_CLIENT_SECRET``` is the OAuth2 client secret obtained from the OpenID provider.
 * ```OIDC_REDIRECT_URI``` is the URL that the OpenID provider will call after it has finished authorization. Should almost always be ```https://example.social/auth/auth/openid_connect/callback```.
