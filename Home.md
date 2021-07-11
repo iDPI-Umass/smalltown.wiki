@@ -8,7 +8,7 @@ Smalltown has some key differences from Mastodon. This wiki documents those diff
 
 ## New features
 
-* [OpenID SSO](https://github.com/chandrn7/civic-logic/wiki/OpenID-SSO)
+* [SSO with Facebook, Google, Twitter, and OpenID](https://github.com/chandrn7/smalltown/wiki/SSO-with-Facebook,-Google,-Twitter,-and-OpenID)
 * [Post queue](https://github.com/chandrn7/smalltown/wiki/Post-queue)
 * [Post digest](https://github.com/chandrn7/smalltown/wiki/Post-digest)
 * [Featured topics](https://github.com/chandrn7/civic-logic/wiki/Featured-topics)
