@@ -12,7 +12,7 @@ Mastodon allows admins to set up Single Sign On (SSO) with frameworks including 
 
 ### Facebook
 
-To set up your site to support SSO with Facebook, you first need to create an app on the [Facebook Developer Platform](https://developers.facebook.com).
+To set up your site to support SSO with Facebook, you first need to create an app on the [Facebook Developer Platform](https://developers.facebook.com). The redirect uri will be: ```https://example.social/auth/auth/facebook/callback```
 
 Next, edit ```.env.production``` to add the following variables:
 
@@ -28,7 +28,7 @@ FACEBOOK_APP_SECRET=example_secret
 
 ### Google
 
-To set up your site to support SSO with Google, you first need to create a project with OAuth credentials on the [Google Cloud Platform](https://console.cloud.google.com).
+To set up your site to support SSO with Google, you first need to create a project with OAuth credentials on the [Google Cloud Platform](https://console.cloud.google.com). The redirect uri will be: ```https://example.social/auth/auth/google_oauth2/callback```
 
 Next, edit ```.env.production``` to add the following variables:
 
@@ -44,7 +44,7 @@ GOOGLE_CLIENT_SECRET=example_secret
 
 ### Twitter
 
-To set up your site to support SSO with Twitter, you first need to create a project with OAuth enabled and email access on the [Twitter Developer Platform](https://developer.twitter.com/en).
+To set up your site to support SSO with Twitter, you first need to create a project with OAuth enabled and email access on the [Twitter Developer Platform](https://developer.twitter.com/en). The redirect uri will be: ```https://example.social/auth/auth/twitter/callback```
 
 Next, edit ```.env.production``` to add the following variables:
 
