@@ -77,7 +77,7 @@ vagrant up
 ```
 Next, start the VirtualBox:
 ```
-vagrant ssh -c "cd /vagrant && foreman start
+vagrant ssh -c "cd /vagrant && foreman start"
 ```
 You should now be able to access the site at `http://localhost:3000`.
 
