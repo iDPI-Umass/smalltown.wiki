@@ -11,6 +11,7 @@ Smalltown has some key differences from Mastodon. This wiki documents those diff
 * [SSO with Facebook, Google, Twitter, and OpenID](https://github.com/chandrn7/smalltown/wiki/SSO-with-Facebook,-Google,-Twitter,-and-OpenID)
 * [Post queue](https://github.com/chandrn7/smalltown/wiki/Post-queue)
 * [Post digest](https://github.com/chandrn7/smalltown/wiki/Post-digest)
+* [Color themes](https://github.com/chandrn7/smalltown/wiki/Color-Themes)
 * [Featured topics](https://github.com/chandrn7/civic-logic/wiki/Featured-topics)
 * [Restore deleted posts](https://github.com/chandrn7/civic-logic/wiki/Restore-deleted-posts)
 * [Local timeline RSS](https://github.com/chandrn7/smalltown/wiki/Local-timeline-RSS)
