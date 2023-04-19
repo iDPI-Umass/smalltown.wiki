@@ -24,7 +24,8 @@ People want to make their site feel unique—applying a custom color is a fast a
 
 Here's a screenshot of what a custom color looks like on the timeline page:
 
-![Screen Shot 2023-04-19 at 12 01 53 PM](https://user-images.githubusercontent.com/25374112/233148645-edfa46d5-bb33-4631-b3e4-1f347b3baff8.png)
+![Screen Shot 2023-04-19 at 12 07 24 PM](https://user-images.githubusercontent.com/25374112/233149110-4bd897c1-87d7-47fc-b40c-eacfe91a7456.png)
+
 
 
 Here's a screenshot of what a custom color looks like on the landing page:
