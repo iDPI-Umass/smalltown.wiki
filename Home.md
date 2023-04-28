@@ -13,6 +13,7 @@ Smalltown has some key differences from Mastodon. This wiki documents those diff
 * [Post digest](https://github.com/chandrn7/smalltown/wiki/Post-digest)
 * [Color themes](https://github.com/chandrn7/smalltown/wiki/Color-Themes)
 * [Custom logos](https://github.com/chandrn7/smalltown/wiki/Custom-Logos)
+* [Custom tutorial flow](https://github.com/chandrn7/smalltown/wiki/Custom-Tutorial-Flow)
 * [Featured topics](https://github.com/chandrn7/civic-logic/wiki/Featured-topics)
 * [Restore deleted posts](https://github.com/chandrn7/civic-logic/wiki/Restore-deleted-posts)
 * [Local timeline RSS](https://github.com/chandrn7/smalltown/wiki/Local-timeline-RSS)
